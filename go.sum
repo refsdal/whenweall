@@ -135,8 +135,8 @@ github.com/testcontainers/testcontainers-go v0.45.0 h1:ss9Stm9KDX6JLgGL4jr2fC5dw
 github.com/testcontainers/testcontainers-go v0.45.0/go.mod h1:VMJZ7M+qhgfEHWNbtjm596OyEOraULSTDaus/h0hmJI=
 github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0 h1:XsZa4fjEGqWVM3psvyJx04+dG3ZOPV0KkwFhJRqzcJM=
 github.com/testcontainers/testcontainers-go/modules/postgres v0.45.0/go.mod h1:v59yuxG94bpGrtq6MTMmrH1It+196bg7mtGwtDx1QEY=
-github.com/thecodearcher/limen v0.2.4 h1:6KpYuj+MAsqkNSStHqpivJoMC/l5la59WTlQ1MkM6Ps=
-github.com/thecodearcher/limen v0.2.4/go.mod h1:8ag1/QLtO2FpsKDs+gP/JiXUBTP0uTsV0lMQhJLerDg=
+github.com/thecodearcher/limen v0.2.5 h1:ovIovzlVGyDDTY29BtI3V+hF0vpYORxXSslSqAv5GQA=
+github.com/thecodearcher/limen v0.2.5/go.mod h1:8ag1/QLtO2FpsKDs+gP/JiXUBTP0uTsV0lMQhJLerDg=
 github.com/thecodearcher/limen/adapters/sql v0.2.2 h1:AiCuBIlovzM60ydZygzl3s1Qu0/D9OsVDJpkmgmVR3w=
 github.com/thecodearcher/limen/adapters/sql v0.2.2/go.mod h1:WwQlbYteUCKT8ApZCFhzivZCOM/2jq6iNNsRS7d0pV0=
 github.com/thecodearcher/limen/plugins/credential-password v0.2.3 h1:MPt6e/5W/vSshljwrhgTqt6NCcxu7ljq4kTeRuZKrhk=
