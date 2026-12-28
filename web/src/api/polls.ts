@@ -25,7 +25,6 @@ export const LIMITS = {
 // ---- client-side validation (a cheap pre-check before the round trip; the Go backend is the
 // real source of truth and validates again) --------------------------------------------------
 
-export const answerSchema = z.enum(['yes', 'ifneedbe', 'no'])
 export const capacitySchema = z.number().int().min(1).max(10000).nullable()
 
 export const optionInputSchema = z.discriminatedUnion('kind', [

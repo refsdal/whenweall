@@ -40,8 +40,6 @@ export const nextSearchSchema = z.object({
   next: z.string().refine(isSafeNext, 'Unsafe redirect target').optional(),
 })
 
-export type NextSearch = z.infer<typeof nextSearchSchema>
-
 /**
  * Re-validates `next` at the point of use (defence in depth: `validateSearch` already rejects an
  * unsafe `next` before a route ever renders, but every redirect/navigate call site re-checks
