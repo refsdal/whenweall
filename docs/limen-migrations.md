@@ -50,12 +50,11 @@ go run ./internal/auth/schemagen
 
 By default it targets the same DSN as step 1; override with `SCHEMAGEN_DSN` if needed.
 
-**3. Run Limen's own CLI to introspect and emit DDL.** Pin the commit to the same sha
-`go.mod` pins Limen to (currently `c6a34aa6dcb4d51a480e2c6ed9cb43e5c6f92ac4` — check
-`go.mod`'s `github.com/thecodearcher/limen` require line for the current value):
+**3. Run Limen's own CLI to introspect and emit DDL.** Use the version `go.mod`
+pins Limen to (its `github.com/thecodearcher/limen` require line):
 
 ```bash
-go run github.com/thecodearcher/limen/cmd/limen@<pinned-sha> generate migrations \
+go run github.com/thecodearcher/limen/cmd/limen@<pinned-version> generate migrations \
   --driver postgres --dsn "postgres://whenweall:whenweall@localhost:5433/whenweall?sslmode=disable" \
   --output /tmp/limen-migrations
 ```

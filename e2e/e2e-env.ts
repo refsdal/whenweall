@@ -23,7 +23,7 @@ export const MAILPIT_CONTAINER = 'whenweall-e2e-mailpit'
  * `docker manifest inspect axllent/mailpit:<tag>` confirms the tag exists. Duplicated in
  * compose.e2e.yaml (compose can't read TypeScript) — keep the two in sync.
  */
-export const MAILPIT_IMAGE = 'axllent/mailpit:v1.31.0'
+export const MAILPIT_IMAGE = 'axllent/mailpit:v1.35.1'
 export const MAILPIT_SMTP_PORT = 1026
 export const MAILPIT_HTTP_PORT = 8026
 

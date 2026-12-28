@@ -18,7 +18,7 @@
 # no-package-manager attack surface, but it ships the things a from-scratch image has to hand-roll
 # — an up-to-date CA bundle (whenweall cannot send mail over TLS without one), /tmp, and the
 # nonroot uid 65532. Pinned by digest; Dependabot bumps it.
-FROM gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+FROM gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5
 
 # Set automatically by buildx, one value per --platform: "linux/amd64", "linux/arm64".
 ARG TARGETPLATFORM

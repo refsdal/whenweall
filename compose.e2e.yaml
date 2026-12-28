@@ -24,7 +24,7 @@ services:
 
   mailpit:
     # Same pinned tag as e2e/e2e-env.ts's MAILPIT_IMAGE; keep them in sync.
-    image: axllent/mailpit:v1.31.0
+    image: axllent/mailpit:v1.35.1
     ports:
       - '127.0.0.1:1026:1025' # SMTP (the app talks to it as mailpit:1025 inside the network)
       - '127.0.0.1:8026:8025' # HTTP API, read by e2e/mailpit.ts
