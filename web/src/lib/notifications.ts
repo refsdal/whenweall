@@ -29,8 +29,6 @@ export const NOTIFICATION_EVENTS = [
   ...BOOKING_NOTIFICATION_EVENTS,
 ] as const
 
-export type PollNotificationEvent = (typeof POLL_NOTIFICATION_EVENTS)[number]
-export type BookingNotificationEvent = (typeof BOOKING_NOTIFICATION_EVENTS)[number]
 export type NotificationEvent = (typeof NOTIFICATION_EVENTS)[number]
 
 /**
@@ -51,9 +49,6 @@ export type DigestEvent = (typeof DIGEST_EVENTS)[number]
 export function isDigestEvent(event: NotificationEvent): event is DigestEvent {
   return (DIGEST_EVENTS as readonly string[]).includes(event)
 }
-
-/** Everything that is not batched — exactly the set the single-event email template covers. */
-export type ImmediateEvent = Exclude<NotificationEvent, DigestEvent>
 
 /**
  * `push` is STORED BUT NEVER DELIVERED. Nothing subscribes a browser, and nothing sends: there is

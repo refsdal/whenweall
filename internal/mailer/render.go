@@ -1,8 +1,8 @@
 // Package mailer renders transactional email — subject, HTML, and a plain-text alternative —
 // from the templates embedded in templates/. It is a straight port of the React Email templates
 // under emails/*.tsx: same visual shell (_Layout.tsx becomes layout.html, an inline-styled table
-// so the markup survives an email client's stripped-down CSS support), same copy (ported from
-// messages/en.json and messages/nb.json into catalog, see messages.go), same set of templates.
+// so the markup survives an email client's stripped-down CSS support), same copy (held in
+// catalog, see messages.go), same set of templates.
 package mailer
 
 import (

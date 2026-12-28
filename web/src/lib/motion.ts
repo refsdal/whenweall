@@ -14,14 +14,7 @@ export const listItem = {
   transition: spring,
 } as const
 
-/** Section reveal used on the landing page; pair with `staggerChildren` on the parent. */
-export const fadeUp = {
-  initial: { opacity: 0, y: 14 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
-} as const
-
-/** Parent variants that stagger `fadeUp` children in. */
+/** Parent variants that stagger `staggerItem` children in. */
 export const staggerContainer = {
   initial: {},
   animate: { transition: { staggerChildren: 0.12, delayChildren: 0.08 } },

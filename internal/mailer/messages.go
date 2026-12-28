@@ -1,9 +1,8 @@
 package mailer
 
-// catalog holds the transactional-email copy for every supported locale, keyed the same way as
-// the app's paraglide message catalog (messages/en.json, messages/nb.json) so the wording here
-// stays a straight port rather than a parallel translation effort. Placeholders use the same
-// `{name}` syntax as paraglide; translate() below does the substitution.
+// catalog holds the transactional-email copy for every supported locale. It is the only copy of
+// these strings: the SPA's paraglide catalog (web/messages/*.json) carries none of them.
+// Placeholders use the same `{name}` syntax as paraglide; translate() below does the substitution.
 var catalog = map[string]map[string]string{
 	"en": {
 		"email_verify_subject": "Verify your email address",
