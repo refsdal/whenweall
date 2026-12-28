@@ -17,6 +17,9 @@ docs/screenshots/*.png
 # local scratch (SDD ledgers, briefs, reports)
 .superpowers/
 
+# Paraglide's plugin cache
+web/project.inlang/cache/
+
 # Go
 dist-go/
 .limen/

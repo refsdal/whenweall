@@ -9,6 +9,10 @@ const config = defineConfig({
     paraglideVitePlugin({
       project: './project.inlang',
       outdir: './src/paraglide',
+      // Paraglide 3 defaults Vite to `virtual-modules`, which leaves only stubs in `outdir`.
+      // Vitest and tsc run without this plugin and read those files from disk, so that default
+      // makes the unit tests fail to load after any `vite build`/`vite dev`.
+      outputStructure: 'message-modules',
       strategy: ['cookie', 'preferredLanguage', 'baseLocale'],
       cookieName: 'whenweall_locale',
     }),
